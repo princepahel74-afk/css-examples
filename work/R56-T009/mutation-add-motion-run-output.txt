@@ -1,0 +1,114 @@
+NOTE  mutation 'add-motion' applied (test is expected to FAIL)
+PASS  [360px reduce] emulated preference applies
+FAIL  [360px reduce] no running animations
+      expected: 0
+      actual:   1
+FAIL  [360px reduce] no animation or transition in any CSS rule
+      expected: 0
+      actual:   3
+FAIL  [360px reduce] no element is animated or has a transition
+      expected: "0|0"
+      actual:   "1|1"
+PASS  [360px reduce] container: column-count 3, column-gap 40px
+PASS  [360px reduce] text renders in 3 columns 40px apart (starts 0, 109, 219)
+PASS  [360px reduce] Tab reaches textarea.playable-css
+PASS  [360px reduce] textarea.playable-css shows a visible focus outline
+PASS  [360px reduce] textarea.playable-css looks different when focused
+PASS  [360px reduce] Tab reaches textarea.playable-html
+PASS  [360px reduce] textarea.playable-html shows a visible focus outline
+PASS  [360px reduce] textarea.playable-html looks different when focused
+PASS  [360px reduce] Tab reaches #reset
+PASS  [360px reduce] #reset shows a visible focus outline
+PASS  [360px reduce] #reset looks different when focused
+PASS  [360px reduce] editing the CSS changes column-gap to 10px
+PASS  [360px reduce] Enter on Reset restores column-gap 40px
+FAIL  [360px reduce] still no running animations after interacting
+      expected: 0
+      actual:   1
+PASS  [360px reduce] no unexpected page errors
+PASS  [360px no-preference] emulated preference applies
+FAIL  [360px no-preference] no running animations
+      expected: 0
+      actual:   1
+FAIL  [360px no-preference] no animation or transition in any CSS rule
+      expected: 0
+      actual:   3
+FAIL  [360px no-preference] no element is animated or has a transition
+      expected: "0|0"
+      actual:   "1|1"
+PASS  [360px no-preference] container: column-count 3, column-gap 40px
+PASS  [360px no-preference] text renders in 3 columns 40px apart (starts 0, 109, 219)
+PASS  [360px no-preference] Tab reaches textarea.playable-css
+PASS  [360px no-preference] textarea.playable-css shows a visible focus outline
+PASS  [360px no-preference] textarea.playable-css looks different when focused
+PASS  [360px no-preference] Tab reaches textarea.playable-html
+PASS  [360px no-preference] textarea.playable-html shows a visible focus outline
+PASS  [360px no-preference] textarea.playable-html looks different when focused
+PASS  [360px no-preference] Tab reaches #reset
+PASS  [360px no-preference] #reset shows a visible focus outline
+PASS  [360px no-preference] #reset looks different when focused
+PASS  [360px no-preference] editing the CSS changes column-gap to 10px
+PASS  [360px no-preference] Enter on Reset restores column-gap 40px
+FAIL  [360px no-preference] still no running animations after interacting
+      expected: 0
+      actual:   1
+PASS  [360px no-preference] no unexpected page errors
+PASS  [360px] same content with reduced motion and without
+PASS  [1280px reduce] emulated preference applies
+FAIL  [1280px reduce] no running animations
+      expected: 0
+      actual:   1
+FAIL  [1280px reduce] no animation or transition in any CSS rule
+      expected: 0
+      actual:   3
+FAIL  [1280px reduce] no element is animated or has a transition
+      expected: "0|0"
+      actual:   "1|1"
+PASS  [1280px reduce] container: column-count 3, column-gap 40px
+PASS  [1280px reduce] text renders in 3 columns 40px apart (starts 0, 247, 493)
+PASS  [1280px reduce] Tab reaches textarea.playable-css
+PASS  [1280px reduce] textarea.playable-css shows a visible focus outline
+PASS  [1280px reduce] textarea.playable-css looks different when focused
+PASS  [1280px reduce] Tab reaches textarea.playable-html
+PASS  [1280px reduce] textarea.playable-html shows a visible focus outline
+PASS  [1280px reduce] textarea.playable-html looks different when focused
+PASS  [1280px reduce] Tab reaches #reset
+PASS  [1280px reduce] #reset shows a visible focus outline
+PASS  [1280px reduce] #reset looks different when focused
+PASS  [1280px reduce] editing the CSS changes column-gap to 10px
+PASS  [1280px reduce] Enter on Reset restores column-gap 40px
+FAIL  [1280px reduce] still no running animations after interacting
+      expected: 0
+      actual:   1
+PASS  [1280px reduce] no unexpected page errors
+PASS  [1280px no-preference] emulated preference applies
+FAIL  [1280px no-preference] no running animations
+      expected: 0
+      actual:   1
+FAIL  [1280px no-preference] no animation or transition in any CSS rule
+      expected: 0
+      actual:   3
+FAIL  [1280px no-preference] no element is animated or has a transition
+      expected: "0|0"
+      actual:   "1|1"
+PASS  [1280px no-preference] container: column-count 3, column-gap 40px
+PASS  [1280px no-preference] text renders in 3 columns 40px apart (starts 0, 247, 493)
+PASS  [1280px no-preference] Tab reaches textarea.playable-css
+PASS  [1280px no-preference] textarea.playable-css shows a visible focus outline
+PASS  [1280px no-preference] textarea.playable-css looks different when focused
+PASS  [1280px no-preference] Tab reaches textarea.playable-html
+PASS  [1280px no-preference] textarea.playable-html shows a visible focus outline
+PASS  [1280px no-preference] textarea.playable-html looks different when focused
+PASS  [1280px no-preference] Tab reaches #reset
+PASS  [1280px no-preference] #reset shows a visible focus outline
+PASS  [1280px no-preference] #reset looks different when focused
+PASS  [1280px no-preference] editing the CSS changes column-gap to 10px
+PASS  [1280px no-preference] Enter on Reset restores column-gap 40px
+FAIL  [1280px no-preference] still no running animations after interacting
+      expected: 0
+      actual:   1
+PASS  [1280px no-preference] no unexpected page errors
+PASS  [1280px] same content with reduced motion and without
+
+62/78 checks passed
+EXIT CODE: 1
