@@ -1,0 +1,13 @@
+PASS  [page] orphans: no split paragraph leaves fewer than 3 lines in a column
+PASS  [page] live-edit: typing in the CSS textarea updates the preview at once
+PASS  [page] reset: Reset restores the CSS and the original layout
+PASS  [page] no unexpected page errors
+PASS  [fixture style-rule] fails only "orphans"
+PASS  [fixture style-rule] no page errors (the break is behavioural, not a crash)
+PASS  [fixture event-binding] fails only "live-edit"
+PASS  [fixture event-binding] no page errors (the break is behavioural, not a crash)
+PASS  [source] orphans.html still declares orphans: 3 (style and textarea)
+PASS  [source] orphans.html still binds the CSS textarea to input
+
+10/10 checks passed
+EXIT CODE: 0
