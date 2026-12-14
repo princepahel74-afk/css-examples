@@ -1,0 +1,234 @@
+{
+  "task": "R56-T007",
+  "entryPoint": "/tools/box-shadow-generator/index.html",
+  "walkthroughSource": "tools/box-shadow-generator/README.md",
+  "mutation": "stale-doc",
+  "startedAt": "2026-12-14T07:47:15.864Z",
+  "inputs": {
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "steps": [
+      "start",
+      "click +",
+      "Position x = 25 + Enter",
+      "delete layer"
+    ]
+  },
+  "tools": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "chromium": "158.0.8127.36",
+    "platform": "linux x64"
+  },
+  "observed": {
+    "initialShadow": "none",
+    "initialCss": "element {\n\twidth: \n300px;\n\theight: \n100px;\n\tbackground-color: \n#FFFFFF;\n\tposition: \nrelative;\n}",
+    "addedShadow": "rgb(146, 163, 178) 5px -5px 5px 0px",
+    "addedCss": "element {\n\twidth: \n300px;\n\theight: \n100px;\n\tbackground-color: \n#FFFFFF;\n\tposition: \nrelative;\n\tbox-shadow: \n5px -5px 5px 0px #92A3B2;\n}",
+    "colour": "#92A3B2",
+    "movedShadow": "rgb(146, 163, 178) 25px -5px 5px 0px",
+    "movedCss": "element {\n\twidth: \n300px;\n\theight: \n100px;\n\tbackground-color: \n#FFFFFF;\n\tposition: \nrelative;\n\tbox-shadow: \n25px -5px 5px 0px #92A3B2;\n}",
+    "deletedShadow": "none"
+  },
+  "summary": {
+    "total": 32,
+    "passed": 30,
+    "failed": 2
+  },
+  "checks": [
+    {
+      "name": "README documents 9 selectors",
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    {
+      "name": "README documents 3 expected CSS blocks",
+      "expected": "added,initial,moved",
+      "actual": "added,initial,moved",
+      "pass": true
+    },
+    {
+      "name": "README documents 2 expected preview values",
+      "expected": "added,moved",
+      "actual": "added,moved",
+      "pass": true
+    },
+    {
+      "name": "[setup] documented URL opens the tool",
+      "expected": "Box-shadow generator",
+      "actual": "Box-shadow generator",
+      "pass": true
+    },
+    {
+      "name": "[selectors] #layer_manager matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] #layer_manager [data-type=\"add\"] matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] #stack_container > .container matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] #obj-element matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] .ui-slider-input[data-topic=\"posX\"] input matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] #shadow_properties matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] #output .output[data-topic=\"element\"] matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[step 1] three stacks: element, :before, :after",
+      "expected": "element|:before|:after",
+      "actual": "element|:before|:after",
+      "pass": true
+    },
+    {
+      "name": "[step 1] no shadow layers yet",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[step 1] preview has no shadow",
+      "expected": "none",
+      "actual": "none",
+      "pass": true
+    },
+    {
+      "name": "[step 1] generated CSS matches the README",
+      "expected": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;}",
+      "actual": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;}",
+      "pass": true
+    },
+    {
+      "name": "[selectors] #stack_container .node[data-shid=\"0\"] matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[selectors] #stack_container .node[data-shid=\"0\"] .delete matches the page",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[step 2] layer 'shadow 0' appears",
+      "expected": "shadow 0",
+      "actual": "shadow 0",
+      "pass": true
+    },
+    {
+      "name": "[step 2] new layer is active",
+      "expected": "layer",
+      "actual": "layer",
+      "pass": true
+    },
+    {
+      "name": "[step 2] Shadow properties panel is shown",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[step 2] preview offset, blur and spread match the README",
+      "expected": "5px -5px 5px 0px",
+      "actual": "5px -5px 5px 0px",
+      "pass": true
+    },
+    {
+      "name": "[step 2] generated CSS matches the README",
+      "expected": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;box-shadow:5px-5px5px0px#RRGGBB;}",
+      "actual": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;box-shadow:5px-5px5px0px#92A3B2;}",
+      "pass": true
+    },
+    {
+      "name": "[step 2] preview uses the same colour as the CSS",
+      "expected": "[146,163,178]",
+      "actual": "[146,163,178]",
+      "pass": true
+    },
+    {
+      "name": "[step 2] random colour is in the documented range (saturation 0-74 %, value 50-99 %)",
+      "expected": "s <= 75, 49 <= v <= 100",
+      "actual": "s=18, v=70",
+      "pass": true
+    },
+    {
+      "name": "[step 3] Position x box shows 25",
+      "expected": "25",
+      "actual": "25",
+      "pass": true
+    },
+    {
+      "name": "[step 3] preview offset, blur and spread match the README",
+      "expected": "25px -5px 5px 0px",
+      "actual": "25px -5px 5px 0px",
+      "pass": true
+    },
+    {
+      "name": "[step 3] generated CSS matches the README",
+      "expected": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;box-shadow:20px-5px5px0px#RRGGBB;}",
+      "actual": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;box-shadow:25px-5px5px0px#92A3B2;}",
+      "pass": false
+    },
+    {
+      "name": "[step 3] colour is unchanged after moving",
+      "expected": "#92A3B2",
+      "actual": null,
+      "pass": false
+    },
+    {
+      "name": "[step 4] layer is gone",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[step 4] preview has no shadow again",
+      "expected": "none",
+      "actual": "none",
+      "pass": true
+    },
+    {
+      "name": "[step 4] generated CSS is back to the starting state",
+      "expected": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;}",
+      "actual": "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;}",
+      "pass": true
+    },
+    {
+      "name": "[page] no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    }
+  ]
+}

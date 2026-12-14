@@ -1,0 +1,40 @@
+NOTE  mutation 'stale-doc': README copy says 20px instead of 25px (test is expected to FAIL)
+PASS  README documents 9 selectors
+PASS  README documents 3 expected CSS blocks
+PASS  README documents 2 expected preview values
+PASS  [setup] documented URL opens the tool
+PASS  [selectors] #layer_manager matches the page
+PASS  [selectors] #layer_manager [data-type="add"] matches the page
+PASS  [selectors] #stack_container > .container matches the page
+PASS  [selectors] #obj-element matches the page
+PASS  [selectors] .ui-slider-input[data-topic="posX"] input matches the page
+PASS  [selectors] #shadow_properties matches the page
+PASS  [selectors] #output .output[data-topic="element"] matches the page
+PASS  [step 1] three stacks: element, :before, :after
+PASS  [step 1] no shadow layers yet
+PASS  [step 1] preview has no shadow
+PASS  [step 1] generated CSS matches the README
+PASS  [selectors] #stack_container .node[data-shid="0"] matches the page
+PASS  [selectors] #stack_container .node[data-shid="0"] .delete matches the page
+PASS  [step 2] layer 'shadow 0' appears
+PASS  [step 2] new layer is active
+PASS  [step 2] Shadow properties panel is shown
+PASS  [step 2] preview offset, blur and spread match the README
+PASS  [step 2] generated CSS matches the README
+PASS  [step 2] preview uses the same colour as the CSS
+PASS  [step 2] random colour is in the documented range (saturation 0-74 %, value 50-99 %)
+PASS  [step 3] Position x box shows 25
+PASS  [step 3] preview offset, blur and spread match the README
+FAIL  [step 3] generated CSS matches the README
+      expected: "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;box-shadow:20px-5px5px0px#RRGGBB;}"
+      actual:   "element{width:300px;height:100px;background-color:#FFFFFF;position:relative;box-shadow:25px-5px5px0px#92A3B2;}"
+FAIL  [step 3] colour is unchanged after moving
+      expected: "#92A3B2"
+      actual:   null
+PASS  [step 4] layer is gone
+PASS  [step 4] preview has no shadow again
+PASS  [step 4] generated CSS is back to the starting state
+PASS  [page] no unexpected page errors
+
+30/32 checks passed
+EXIT CODE: 1
