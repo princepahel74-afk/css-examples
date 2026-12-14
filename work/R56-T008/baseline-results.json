@@ -1,0 +1,358 @@
+{
+  "task": "R56-T008",
+  "page": "/multicol/spanning/h2-span.html",
+  "label": "baseline",
+  "startedAt": "2026-12-14T07:49:43.924Z",
+  "inputs": {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "payloads": {
+      "css": [
+        {
+          "name": "img onerror string",
+          "text": "<img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">"
+        },
+        {
+          "name": "style break-out attempt",
+          "text": "</style><img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">"
+        }
+      ],
+      "html": [
+        {
+          "name": "img onerror",
+          "text": "<img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+          "element": "img",
+          "attr": "onerror"
+        },
+        {
+          "name": "script element",
+          "text": "<script>window.__r56t008=(window.__r56t008||0)+1</script><p>after</p>",
+          "element": "script"
+        },
+        {
+          "name": "svg onload",
+          "text": "<svg onload=\"window.__r56t008=(window.__r56t008||0)+1\"></svg>",
+          "element": "svg",
+          "attr": "onload"
+        },
+        {
+          "name": "javascript: link",
+          "text": "<a id=\"r56-link\" href=\"javascript:window.__r56t008=(window.__r56t008||0)+1\">link</a>",
+          "element": "a",
+          "attr": "href",
+          "click": "#r56-link"
+        },
+        {
+          "name": "iframe srcdoc",
+          "text": "<iframe srcdoc=\"<script>parent.window.__r56t008=(window.__r56t008||0)+1</script>\"></iframe>",
+          "element": "iframe",
+          "attr": "srcdoc"
+        }
+      ]
+    }
+  },
+  "tools": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "chromium": "158.0.8127.36",
+    "platform": "linux x64"
+  },
+  "observed": {
+    "css": {
+      "img onerror string": {
+        "styleText": "<img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+        "styleChildren": 0,
+        "imgs": 0,
+        "handlerRuns": 0
+      },
+      "style break-out attempt": {
+        "styleText": "</style><img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+        "styleChildren": 0,
+        "imgs": 0,
+        "handlerRuns": 0
+      }
+    },
+    "html": {
+      "img onerror": {
+        "element": true,
+        "attrLeft": true,
+        "sectionHTML": "<img src=\"x\" onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+        "handlerRuns": 1
+      },
+      "script element": {
+        "element": true,
+        "attrLeft": false,
+        "sectionHTML": "<script>window.__r56t008=(window.__r56t008||0)+1</script><p>after</p>",
+        "handlerRuns": 0
+      },
+      "svg onload": {
+        "element": true,
+        "attrLeft": true,
+        "sectionHTML": "<svg onload=\"window.__r56t008=(window.__r56t008||0)+1\"></svg>",
+        "handlerRuns": 0
+      },
+      "javascript: link": {
+        "element": true,
+        "attrLeft": true,
+        "sectionHTML": "<a id=\"r56-link\" href=\"javascript:window.__r56t008=(window.__r56t008||0)+1\">link</a>",
+        "handlerRuns": 1
+      },
+      "iframe srcdoc": {
+        "element": true,
+        "attrLeft": true,
+        "sectionHTML": "<iframe srcdoc=\"&lt;script&gt;parent.window.__r56t008=(window.__r56t008||0)+1&lt;/script&gt;\"></iframe>",
+        "handlerRuns": 1
+      }
+    },
+    "demo": {
+      "columnSpan": "all",
+      "h2Width": 700,
+      "containerWidth": 700,
+      "columnWidth": "200px",
+      "paragraphs": 3
+    }
+  },
+  "summary": {
+    "total": 39,
+    "passed": 31,
+    "failed": 8
+  },
+  "checks": [
+    {
+      "name": "[demo] h2 has column-span: all",
+      "expected": "all",
+      "actual": "all",
+      "pass": true
+    },
+    {
+      "name": "[demo] h2 is as wide as the multicol container",
+      "expected": 700,
+      "actual": 700,
+      "pass": true
+    },
+    {
+      "name": "[demo] container uses column-width: 200px",
+      "expected": "200px",
+      "actual": "200px",
+      "pass": true
+    },
+    {
+      "name": "[demo] 3 paragraphs and the heading render as markup",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "name": "[demo] no page errors on load",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[css: img onerror string] string stays the exact text of the <style>",
+      "expected": "<img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+      "actual": "<img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+      "pass": true
+    },
+    {
+      "name": "[css: img onerror string] no element created inside <style>",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[css: img onerror string] no <img> anywhere in the page",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[css: img onerror string] handler never runs",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[css: img onerror string] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[css: style break-out attempt] string stays the exact text of the <style>",
+      "expected": "</style><img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+      "actual": "</style><img src=x onerror=\"window.__r56t008=(window.__r56t008||0)+1\">",
+      "pass": true
+    },
+    {
+      "name": "[css: style break-out attempt] no element created inside <style>",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[css: style break-out attempt] no <img> anywhere in the page",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[css: style break-out attempt] handler never runs",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[css: style break-out attempt] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[html: img onerror] handler never runs",
+      "expected": 0,
+      "actual": 1,
+      "pass": false
+    },
+    {
+      "name": "[html: img onerror] the <img> markup still renders",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[html: img onerror] its onerror attribute is removed",
+      "expected": false,
+      "actual": true,
+      "pass": false
+    },
+    {
+      "name": "[html: img onerror] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[html: script element] handler never runs",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[html: script element] <script> is not inserted",
+      "expected": false,
+      "actual": true,
+      "pass": false
+    },
+    {
+      "name": "[html: script element] the markup after it still renders",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[html: script element] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[html: svg onload] handler never runs",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[html: svg onload] the <svg> markup still renders",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[html: svg onload] its onload attribute is removed",
+      "expected": false,
+      "actual": true,
+      "pass": false
+    },
+    {
+      "name": "[html: svg onload] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[html: javascript: link] handler never runs",
+      "expected": 0,
+      "actual": 1,
+      "pass": false
+    },
+    {
+      "name": "[html: javascript: link] the <a> markup still renders",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[html: javascript: link] its href attribute is removed",
+      "expected": false,
+      "actual": true,
+      "pass": false
+    },
+    {
+      "name": "[html: javascript: link] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[html: iframe srcdoc] handler never runs",
+      "expected": 0,
+      "actual": 1,
+      "pass": false
+    },
+    {
+      "name": "[html: iframe srcdoc] the <iframe> markup still renders",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[html: iframe srcdoc] its srcdoc attribute is removed",
+      "expected": false,
+      "actual": true,
+      "pass": false
+    },
+    {
+      "name": "[html: iframe srcdoc] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[html: lesson markup] new <h2 class=\"extra\"> renders with its class",
+      "expected": "Second heading|extra",
+      "actual": "Second heading|extra",
+      "pass": true
+    },
+    {
+      "name": "[html: lesson markup] new heading spans all columns",
+      "expected": "all",
+      "actual": "all",
+      "pass": true
+    },
+    {
+      "name": "[html: lesson markup] Reset restores the original demo",
+      "expected": "A heading|3|true",
+      "actual": "A heading|3|true",
+      "pass": true
+    },
+    {
+      "name": "[html: lesson markup] no page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    }
+  ]
+}

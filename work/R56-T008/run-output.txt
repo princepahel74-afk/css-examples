@@ -1,0 +1,42 @@
+PASS  [demo] h2 has column-span: all
+PASS  [demo] h2 is as wide as the multicol container
+PASS  [demo] container uses column-width: 200px
+PASS  [demo] 3 paragraphs and the heading render as markup
+PASS  [demo] no page errors on load
+PASS  [css: img onerror string] string stays the exact text of the <style>
+PASS  [css: img onerror string] no element created inside <style>
+PASS  [css: img onerror string] no <img> anywhere in the page
+PASS  [css: img onerror string] handler never runs
+PASS  [css: img onerror string] no page errors
+PASS  [css: style break-out attempt] string stays the exact text of the <style>
+PASS  [css: style break-out attempt] no element created inside <style>
+PASS  [css: style break-out attempt] no <img> anywhere in the page
+PASS  [css: style break-out attempt] handler never runs
+PASS  [css: style break-out attempt] no page errors
+PASS  [html: img onerror] handler never runs
+PASS  [html: img onerror] the <img> markup still renders
+PASS  [html: img onerror] its onerror attribute is removed
+PASS  [html: img onerror] no page errors
+PASS  [html: script element] handler never runs
+PASS  [html: script element] <script> is not inserted
+PASS  [html: script element] the markup after it still renders
+PASS  [html: script element] no page errors
+PASS  [html: svg onload] handler never runs
+PASS  [html: svg onload] the <svg> markup still renders
+PASS  [html: svg onload] its onload attribute is removed
+PASS  [html: svg onload] no page errors
+PASS  [html: javascript: link] handler never runs
+PASS  [html: javascript: link] the <a> markup still renders
+PASS  [html: javascript: link] its href attribute is removed
+PASS  [html: javascript: link] no page errors
+PASS  [html: iframe srcdoc] handler never runs
+PASS  [html: iframe srcdoc] the <iframe> markup still renders
+PASS  [html: iframe srcdoc] its srcdoc attribute is removed
+PASS  [html: iframe srcdoc] no page errors
+PASS  [html: lesson markup] new <h2 class="extra"> renders with its class
+PASS  [html: lesson markup] new heading spans all columns
+PASS  [html: lesson markup] Reset restores the original demo
+PASS  [html: lesson markup] no page errors
+
+39/39 checks passed
+EXIT CODE: 0

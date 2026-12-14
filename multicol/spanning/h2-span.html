@@ -132,9 +132,40 @@ h2 {
     var htmlCode = textareaHTML.value;
     var cssCode = textareaCSS.value;
 
+    // The HTML editor renders the reader's markup (that is the point of the
+    // demo), but never runs code typed or pasted into it: <script> elements,
+    // inline event handlers (on...), srcdoc and javascript: URLs are removed.
+    // The markup is parsed in an inert <template> first, so nothing loads or
+    // runs while it is cleaned.
+    var URL_ATTRIBUTES = ["href", "src", "xlink:href", "action", "formaction", "data"];
+
+    function renderMarkup(html) {
+      var template = document.createElement("template");
+      template.innerHTML = html;
+      var scripts = template.content.querySelectorAll("script");
+      for (var s = 0; s < scripts.length; s++) {
+        scripts[s].remove();
+      }
+      var nodes = template.content.querySelectorAll("*");
+      for (var i = 0; i < nodes.length; i++) {
+        for (var j = nodes[i].attributes.length - 1; j >= 0; j--) {
+          var name = nodes[i].attributes[j].name.toLowerCase();
+          var value = nodes[i].attributes[j].value.replace(/\s+/g, "").toLowerCase();
+          var isHandler = name.indexOf("on") === 0 || name === "srcdoc";
+          var isScriptUrl =
+            URL_ATTRIBUTES.indexOf(name) !== -1 && value.indexOf("javascript:") === 0;
+          if (isHandler || isScriptUrl) {
+            nodes[i].removeAttribute(nodes[i].attributes[j].name);
+          }
+        }
+      }
+      return template.content;
+    }
+
     function fillCode() {
-      editable.innerHTML = textareaCSS.value;
-      section.innerHTML = textareaHTML.value;
+      // CSS is always text: it becomes the content of the <style> element.
+      editable.textContent = textareaCSS.value;
+      section.replaceChildren(renderMarkup(textareaHTML.value));
     }
 
     reset.addEventListener("click", function () {
